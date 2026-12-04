@@ -2,13 +2,14 @@
 
 **Android & Kotlin Developer | ERP & Business Systems Architect | Cybersecurity Specialist**
 
-I'm a developer from Multan, Pakistan, building Android apps, business systems, and security-focused tools. I'm currently available for freelance work and projects.
+I'm a developer based in Multan, Pakistan, building Android apps, business systems, and security-focused tools. I'm currently available for freelance work and projects.
 
 ## About me
 
-- 🎓 BSc in Information Technology — Emerson University Multan
+- 💼 Android & Kotlin Developer, ERP & Business Systems Architect, and Cybersecurity Specialist
+- 🎓 BSc Information Technology — Emerson University Multan
 - 🛡️ Digital Forensics certification — NAVTTC
-- 💼 Android & Kotlin development, ERP & business systems, and cybersecurity & forensics
+- 📍 Based in Multan, Pakistan
 - 🤝 Available for freelance & projects
 
 ## What I do
@@ -39,19 +40,20 @@ A modern, dark-themed, responsive portfolio website with a skills matrix, filter
 - [Muhammadahmer786/muhammad-ahmer-portfolio](https://github.com/Muhammadahmer786/muhammad-ahmer-portfolio)
 
 ### Dusty Blue Wedding Website Template
-A five-page animated wedding website template with an envelope opening, RSVP form, timeline, gift registry, and love story pages, plus an offline browser editor for personalization.
+A five-page animated wedding website template with an envelope opening, RSVP form, timeline, gift registry, and guestbook.
 
 - HTML, CSS, JavaScript
 
 ## Recent work
 
-- 💍 **Wedding website templates for Etsy** — Dusty Blue, Blue Lace, and Olive Green & Burgundy editions, each with an animated envelope opening, background music, a live countdown, and an RSVP form.
-- 📱 **Android & Kotlin development** — Android apps, including media and downloader apps with AI-powered content analysis.
-- 🏢 **ERP & business systems** — Business systems and local, operator-managed server applications.
-- 🛡️ **Cybersecurity & digital forensics** — Threat checks, static analysis, and encrypted document protection.
+- 💍 **Wedding website templates** — Dusty Blue, Blue Lace, Olive Green & Burgundy, and Sage Green & Ivory editions
+- 📱 **Android & Kotlin development** — Android apps, including media and downloader apps with AI-powered content analysis
+- 🏢 **ERP & business systems** — Business systems and local, operator-managed server applications
+- 🛡️ **Cybersecurity & digital forensics** — Threat checks, static analysis, and encrypted document protection
 
 ## Connect with me
 
-- 💼 Fiverr: [fiverr.com/ahmer09713](https://www.fiverr.com/ahmer09713)
+- 🐙 GitHub: [github.com/Muhammadahmer786](https://github.com/Muhammadahmer786)
 - 🔗 LinkedIn: [linkedin.com/in/muhammad-ahmer-1a92b6363](https://www.linkedin.com/in/muhammad-ahmer-1a92b6363/)
+- 💼 Fiverr: [fiverr.com/ahmer09713](https://www.fiverr.com/ahmer09713)
 - 📍 Multan, Pakistan
