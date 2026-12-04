@@ -43,6 +43,13 @@ A five-page animated wedding website template with an envelope opening, RSVP for
 
 - HTML, CSS, JavaScript
 
+## Recent work
+
+- 💍 **Wedding website templates for Etsy** — Dusty Blue, Blue Lace, and Olive Green & Burgundy editions, each with an animated envelope opening, background music, a live countdown, and an RSVP form.
+- 📱 **Android & Kotlin development** — Android apps, including media and downloader apps with AI-powered content analysis.
+- 🏢 **ERP & business systems** — Business systems and local, operator-managed server applications.
+- 🛡️ **Cybersecurity & digital forensics** — Threat checks, static analysis, and encrypted document protection.
+
 ## Connect with me
 
 - 💼 Fiverr: [fiverr.com/ahmer09713](https://www.fiverr.com/ahmer09713)
